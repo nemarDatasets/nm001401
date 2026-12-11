@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
+  "description": "A BIDS-formatted derivative of a 128-channel BioSemi EEG dataset from 21 healthy adults controlling a robotic hand at the individual finger level through a brain-computer interface. Recordings were sampled at 1024 Hz and cover offline and real-time online motor execution and motor imagery tasks, with target finger event markers. The dataset supports research on noninvasive, fine-grained BCI control.",
+  "methods_description": "128-channel BioSemi ActiveTwo EEG recorded at 1024 Hz from 21 participants performing individual-finger motor execution and motor imagery, in offline and real-time online robotic hand BCI sessions. Original MAT run files were converted to BIDS EDF with biosemi128 electrode coordinates and finger-target event markers (thumb, index, middle, pinky).",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Yidan Ding": {
       "orcid": "0009-0003-9363-7755",
@@ -16,6 +21,29 @@
       "orcid": "0000-0003-2944-8602"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "robotic hand control"
+    },
+    {
+      "term": "individual finger decoding"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1184/R1/29104040.v2",
@@ -38,47 +66,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "217 GB (6385 files)"
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "A BIDS-formatted EEG dataset of 128-channel BioSemi recordings sampled at 1024 Hz from 21 healthy adults. Participants performed individual-finger motor execution and motor imagery to control a robotic hand in offline and real-time online brain-computer interface sessions. The dataset includes target finger event markers and electrode coordinates, and was converted from the original MAT files to EDF.",
-  "methods_description": "128-channel BioSemi ActiveTwo EEG was recorded at 1024 Hz during offline and real-time online finger motor execution and motor imagery tasks. Continuous MAT run structures with events and biosemi128.elc coordinates were converted to BIDS EDF with scrubbed timestamps and target finger event markers.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "motor execution"
-    },
-    {
-      "term": "robotic hand control"
-    },
-    {
-      "term": "finger decoding"
-    }
   ],
   "source_hash": "2a8ac623a9c7e12b6d26b23fdd2b7e27addd2035ffb6f4f9f8770b8648ef6da2"
 }
