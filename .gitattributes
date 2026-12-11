@@ -1,0 +1,7 @@
+# Keep BIDS metadata, sidecars, and NeuralReport HTML in regular Git (never git-annex)
+*.html annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.md annex.largefiles=nothing
