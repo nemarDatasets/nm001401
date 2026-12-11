@@ -1,0 +1,32 @@
+{
+  "Name": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Yidan Ding",
+    "Bin He"
+  ],
+  "HowToAcknowledge": "Please cite Ding, Y., Udompanyawit, C., Zhang, Y., & He, B. (2025). EEG-based brain-computer interface enables real-time robotic hand control at individual finger level. Nature Communications, 16(1), 5401. doi:10.1038/s41467-025-61064-x.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41467-025-61064-x",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12209421/"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.1184/R1/29104040.v2",
+      "URL": "https://kilthub.cmu.edu/articles/dataset/EEG-BCI_Dataset_for_Real-time_Robotic_Hand_Control_at_Individual_Finger_Level/29104040/2",
+      "Version": "2"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Kilthub MAT-to-BIDS EDF conversion pipeline (nemar-digestion-framework)",
+      "Description": "Converted 128-channel BioSemi FieldTrip MAT run files and finger-target events to BIDS EDF with biosemi128.elc coordinates."
+    }
+  ],
+  "EthicsApprovals": [
+    "Every experiment involving human participants have been carried out following a protocol approved by the Institutional Review Board of Carnegie Mellon University. Each participant gave informed written consent."
+  ]
+}

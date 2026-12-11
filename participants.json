@@ -1,0 +1,15 @@
+{
+  "participant_id": {
+    "Description": "Anonymized upstream participant identifier (S01..S21)."
+  },
+  "n_sessions": {
+    "Description": "Number of experimental condition sessions converted for the participant."
+  },
+  "n_runs": {
+    "Description": "Total experimental runs converted for the participant."
+  },
+  "duration_hours": {
+    "Description": "Total continuous EEG recording duration across all runs.",
+    "Units": "h"
+  }
+}
