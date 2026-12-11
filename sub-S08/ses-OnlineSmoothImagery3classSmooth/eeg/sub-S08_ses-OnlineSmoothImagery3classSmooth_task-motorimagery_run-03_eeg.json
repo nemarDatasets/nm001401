@@ -1,0 +1,21 @@
+{
+  "TaskName": "motorimagery",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1024.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 154.0,
+  "RecordingType": "continuous",
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 128,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "ActiveTwo",
+  "SoftwareVersions": "ActiView 9.02 (Win64)",
+  "TaskDescription": "Individual-finger robotic hand BCI (OnlineSmoothImagery_3class_Smooth): thumb, index, middle, or pinky motorimagery."
+}
