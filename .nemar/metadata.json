@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yidan Ding": {
+      "orcid": "0009-0003-9363-7755",
+      "affiliations": [
+        {
+          "name": "Carnegie Mellon University",
+          "identifier": "https://ror.org/05x2bcf33",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Bin He": {
+      "orcid": "0000-0003-2944-8602"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1184/R1/29104040.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-025-61064-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001401",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001401",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "217 GB (6385 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A BIDS-formatted EEG dataset of 128-channel BioSemi recordings sampled at 1024 Hz from 21 healthy adults. Participants performed individual-finger motor execution and motor imagery to control a robotic hand in offline and real-time online brain-computer interface sessions. The dataset includes target finger event markers and electrode coordinates, and was converted from the original MAT files to EDF.",
+  "methods_description": "128-channel BioSemi ActiveTwo EEG was recorded at 1024 Hz during offline and real-time online finger motor execution and motor imagery tasks. Continuous MAT run structures with events and biosemi128.elc coordinates were converted to BIDS EDF with scrubbed timestamps and target finger event markers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor execution"
+    },
+    {
+      "term": "robotic hand control"
+    },
+    {
+      "term": "finger decoding"
+    }
+  ],
+  "source_hash": "2a8ac623a9c7e12b6d26b23fdd2b7e27addd2035ffb6f4f9f8770b8648ef6da2"
+}
