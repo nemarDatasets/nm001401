@@ -1,2 +1,5 @@
+1.0.1 2026-12-16
+  - Added verbatim LICENSE file matching dataset_description.json (CC-BY-NC-4.0).
+
 1.0.0 2026-12-11
   - Converted 128-ch BioSemi EEG MAT recordings from CMU Kilthub doi:10.1184/R1/29104040.v2 (CC-BY-NC-4.0) to BIDS EDF.
