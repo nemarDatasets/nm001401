@@ -1,6 +1,6 @@
 {
   "Name": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-4.0",
@@ -22,7 +22,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "Kilthub MAT-to-BIDS EDF conversion pipeline (nemar-digestion-framework)",
+      "Name": "MAT-to-BIDS EDF conversion pipeline",
       "Description": "Converted 128-channel BioSemi FieldTrip MAT run files and finger-target events to BIDS EDF with biosemi128.elc coordinates."
     }
   ],
