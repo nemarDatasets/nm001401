@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "description": "A 128-channel BioSemi ActiveTwo EEG dataset recorded at 1024 Hz from 21 healthy adults performing individual-finger motor execution and motor imagery to control a robotic hand through a brain-computer interface. It covers offline and real-time online sessions, with target-finger event markers. The data were converted to BIDS EDF from the original Kilthub release.",
-  "methods_description": "Continuous 128-channel BioSemi ActiveTwo EEG was recorded at 1024 Hz during offline and online finger motor execution and motor imagery tasks. Original MAT run files were converted to BIDS EDF with biosemi128.elc electrode coordinates and finger-target event markers (thumb, index, middle, pinky, trial end). Recording timestamps were scrubbed.",
+  "description": "A BIDS-formatted derivative EEG dataset of 21 participants performing offline and real-time online robotic hand control at the individual-finger level using motor execution and motor imagery. It comprises 6,384 continuous 128-channel BioSemi recordings (about 246.7 hours) across 738 sessions, converted from the Carnegie Mellon KiltHub release to EDF with events and electrode coordinates. The data support research on noninvasive brain-computer interfaces for fine-grained robotic control.",
+  "methods_description": "Continuous EEG was recorded with a 128-channel BioSemi ActiveTwo system at 1,024 Hz during offline and online motor execution and motor imagery tasks with 2-class and 3-class finger targets (thumb, index, middle, pinky). Sessions included base, finetune, and smooth-control conditions. The original FieldTrip MAT files were converted to BIDS EDF with biosemi128.elc electrode coordinates and event tables.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "robotic hand control"
     },
     {
-      "term": "individual finger decoding"
+      "term": "finger decoding"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2752c25d333703ad529d19f317e02a28ac0d5ef0f4e9b15b5b79da335cc81772"
+  "source_hash": "88386d78ac5093c7b5c69d5f90076c5e3db328eb841248f30f2a0b95c322cf71"
 }
