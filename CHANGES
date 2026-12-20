@@ -1,4 +1,4 @@
-1.0.2	2026-12-20
+1.0.3	2026-12-20
 	- Corrected the README and dataset metadata to document the derivative BIDS conversion, complete subject/session/recording inventory, 128-channel 1024 Hz recordings, marker set, and directory layout.
 	- Replaced internal curation-framework wording in GeneratedBy with neutral pipeline wording and refreshed the official CC-BY-NC-4.0 LICENSE.
 

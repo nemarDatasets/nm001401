@@ -4,9 +4,9 @@ This is a derivative BIDS EEG dataset converted from the Carnegie Mellon Univers
 
 ## Dataset contents
 
-`DatasetType` is `derivative` because the upstream FieldTrip MATLAB run files were converted to BIDS-compatible EDF run files and accompanied by BIDS sidecars, event tables, and electrode coordinates; this is not an unprocessed raw-data distribution.
+`DatasetType` is `derivative` because the upstream FieldTrip MATLAB run files were converted to BIDS-compatible EDF run files and accompanied by BIDS sidecars, event tables, and electrode coordinates; this is not an unprocessed source-recording distribution.
 
-The dataset contains exactly 21 anonymized subjects, `sub-S01` through `sub-S21`, with 738 sessions and 6,384 continuous EEG recordings totaling 246.6997 hours. Subject-level session and run totals are recorded in `participants.tsv` and described by `participants.json`.
+The dataset contains exactly 21 anonymized subjects, `sub-S01` through `sub-S21`, with 738 sessions and 6384 continuous EEG recordings totaling 246.6997 hours. Subject-level session and run totals are recorded in `participants.tsv` and described by `participants.json`.
 
 The exact session labels present in the repository are:
 
@@ -27,7 +27,7 @@ Not every subject has every session label; the exact per-subject inventory is th
 
 ## Recording and event details
 
-- All 6,384 recordings are BioSemi ActiveTwo continuous EEG with exactly 128 EEG channels per recording and a sampling rate of exactly 1,024 Hz. The same values are present in every `*_eeg.json` and `*_channels.tsv` recording description.
+- All 6384 recordings are BioSemi ActiveTwo continuous EEG with exactly 128 EEG channels per recording and a sampling rate of exactly 1024 Hz. The same values are present in every `*_eeg.json` and `*_channels.tsv` recording description.
 - The recordings use `task-motorexecution` for 2,420 runs and `task-motorimagery` for 3,964 runs. The task labels describe offline and real-time online robotic hand control at the individual-finger level.
 - Each run has an EDF file, EEG sidecar, channels table, events TSV, and events JSON. Event markers are `target_thumb`, `target_index`, `target_middle`, `target_pinky`, and `trial_end`; the corresponding event codes are 4, 1, 2, 3, and 5, respectively. Event onsets are in seconds and samples, with zero-duration impulse events.
 - Recording timestamps are scrubbed (`acq_time` is `n/a` in `*_scans.tsv`; EEG sidecars do not expose an acquisition date).
@@ -35,7 +35,7 @@ Not every subject has every session label; the exact per-subject inventory is th
 
 ## Derivatives
 
-`derivatives/neuralreport/` contains a quality-control and feasibility report: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`. Its report sampled 210 of the 6,384 recordings for waveform/PSD figures and verified all 6,384 EDF headers and durations.
+`derivatives/neuralreport/` contains a quality-control and feasibility report: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`. Its report sampled 210 of the 6384 recordings for waveform/PSD figures and verified all 6384 EDF headers and durations.
 
 ## Directory layout
 
@@ -56,7 +56,7 @@ sub-*/ses-*/
     *_space-CapTrak_*.tsv/json Electrode coordinates and coordinate system
 ```
 
-There are no `code/` or `sourcedata/` directories in this repository. No MATLAB or ZIP source archives are included; the converted EDF recordings are retained under each subject/session `eeg/` directory.
+There are no processing scripts or source archives in this repository. No MATLAB or ZIP source archives are included; the converted EDF recordings are retained under each subject/session `eeg/` directory.
 
 ## Ethics
 
