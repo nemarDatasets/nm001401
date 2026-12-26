@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "description": "A BIDS-formatted derivative of a 128-channel BioSemi EEG dataset from 21 participants performing offline and real-time online brain-computer interface control of a robotic hand at the individual finger level. It includes motor execution and motor imagery sessions with 2-class and 3-class finger decoding, base, finetune and smoothing conditions. The data comprise 6384 continuous recordings (about 246.7 hours) converted from FieldTrip MAT files to EDF with events and electrode coordinates.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (128 channels, 1024 Hz) while participants performed or imagined individual finger movements (thumb, index, middle, pinky) for robotic hand control. Original FieldTrip MAT run files were converted to BIDS EDF with event tables and CapTrak electrode coordinates based on biosemi128.elc.",
+  "description": "This BIDS derivative provides continuous 128-channel BioSemi EEG recordings and finger-target event markers from 21 participants in a brain-computer interface study of real-time robotic hand control at the individual finger level. It includes offline training and online control sessions, covering both finger movement execution and motor imagery, with 6,384 runs sampled at 1024 Hz and converted from MATLAB to EDF. The data are a BIDS conversion of the Carnegie Mellon KiltHub release.",
+  "methods_description": "EEG was acquired with a 128-channel BioSemi ActiveTwo system at 1024 Hz while participants performed or imagined finger movements in offline training and online robotic hand control sessions with base, fine-tuned and smoothed decoders. Source MATLAB FieldTrip run files were converted to BIDS EDF with electrode positions from the biosemi128.elc template in CapTrak coordinates.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,7 +26,10 @@
       "term": "EEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "motor imagery"
@@ -79,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "42a6189790cf202dca96e77979a76963560edddc07ed2050a52676fc139364af"
+  "source_hash": "19b5d65846b844cae76573d80397c034f0df16dca93d19b30ad0e068339f49fe"
 }
