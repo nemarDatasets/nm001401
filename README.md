@@ -1,6 +1,6 @@
 # EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level
 
-This BIDS derivative contains continuous EEG and finger task events from all 21 participants in the robotic hand control study. It includes every source run for 20 participants and part of the runs for `sub-S07` (see Coverage of the source release). The conversion retained the acquisition rate of 1024 Hz and exported the source MATLAB signals to EDF. The paper also describes analyses at 100 Hz. Those processed signals and the online classifier predictions and probabilities are outside this release.
+This BIDS derivative contains continuous EEG and finger task events from all 21 participants in the robotic hand control study. It includes every source run for 20 participants and part of the runs for `sub-S07` (see Coverage of the source release). The conversion retained the acquisition rate of 1024 Hz and exported the source MATLAB signals to EDF. For online decoding and subsequent analyses, the authors re-referenced the EEG to the common average and downsampled it to 100 Hz. Those processed signals and the online classifier predictions and probabilities are outside this release.
 
 ## Source
 
@@ -70,7 +70,7 @@ EDF stores these recordings in one-second records. When a run did not fill its l
 dataset_description.json       Dataset metadata and provenance
 README.md                      This documentation
 CHANGES                        Tab-separated version history
-LICENSE                        CC-BY-NC-4.0 legal code, as published by Creative Commons
+LICENSE                        NEMAR license notice followed by the CC-BY-NC-4.0 legal code
 participants.tsv/json          Subject inventory and column definitions
 derivatives/neuralreport/      QC report and derivative metadata
 sub-*/ses-*/

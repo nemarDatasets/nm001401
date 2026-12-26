@@ -1,3 +1,6 @@
+1.0.9	2026-12-26
+	- Documented the NEMAR notice restored above the CC-BY-NC-4.0 legal code after 1.0.8. Clarified how the study processed the EEG for analysis. The deposited recordings remain at 1024 Hz.
+
 1.0.8	2026-12-26
 	- Replaced the LICENSE file with the unmodified CC-BY-NC-4.0 legal code published by Creative Commons, without the added notice line, and updated its README description. No recordings changed.
 
