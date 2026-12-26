@@ -70,7 +70,7 @@ EDF stores these recordings in one-second records. When a run did not fill its l
 dataset_description.json       Dataset metadata and provenance
 README.md                      This documentation
 CHANGES                        Tab-separated version history
-LICENSE                        CC-BY-NC-4.0 legal code below a one-line NEMAR notice
+LICENSE                        CC-BY-NC-4.0 legal code, as published by Creative Commons
 participants.tsv/json          Subject inventory and column definitions
 derivatives/neuralreport/      QC report and derivative metadata
 sub-*/ses-*/

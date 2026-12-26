@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+	- Replaced the LICENSE file with the unmodified CC-BY-NC-4.0 legal code published by Creative Commons, without the added notice line, and updated its README description. No recordings changed.
+
 1.0.7	2026-12-26
 	- Corrected the README coverage statement. It now reports that 144 source runs of sub-S07 are not included, of which 8 belong to the condition without event markers. No recordings changed.
 
