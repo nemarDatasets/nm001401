@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+	- Clarified in the README that the LICENSE file holds the CC-BY-NC-4.0 legal code below a one-line NEMAR notice.
+
 1.0.5	2026-12-26
 	- Documented the end-of-run padding and prefilter text in the EDF files. Corrected the description of the quality-control report and its summary metadata.
 
