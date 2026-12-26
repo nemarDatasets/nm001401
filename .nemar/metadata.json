@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "description": "This BIDS derivative provides continuous 128-channel BioSemi EEG recordings and finger-target event markers from 21 participants in a brain-computer interface study of real-time robotic hand control at the individual finger level. It includes offline training and online control sessions, covering both finger movement execution and motor imagery, with 6,384 runs sampled at 1024 Hz and converted from MATLAB to EDF. The data are a BIDS conversion of the Carnegie Mellon KiltHub release.",
-  "methods_description": "EEG was acquired with a 128-channel BioSemi ActiveTwo system at 1024 Hz while participants performed or imagined finger movements in offline training and online robotic hand control sessions with base, fine-tuned and smoothed decoders. Source MATLAB FieldTrip run files were converted to BIDS EDF with electrode positions from the biosemi128.elc template in CapTrak coordinates.",
+  "description": "A BIDS derivative of continuous 128-channel EEG recorded from 21 participants performing real-time robotic hand control at the individual finger level. It covers finger movement execution and motor imagery in offline training and online control conditions, with 6,384 runs (about 246.7 hours) converted from the original MATLAB files to EDF at 1024 Hz. Finger target events are provided in the event tables. The data support research on non-invasive brain-computer interfaces and finger-level decoding.",
+  "methods_description": "EEG was recorded with a 128-channel BioSemi ActiveTwo system at 1024 Hz while participants performed or imagined finger movements in offline and online sessions. Online sessions used base, fine-tuned and smoothed decoders. Source MATLAB (FieldTrip) files were converted to BIDS EDF with electrode positions from the biosemi128.elc template in CapTrak coordinates. Event markers were recoded with a consistent numeric scheme across runs.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "19b5d65846b844cae76573d80397c034f0df16dca93d19b30ad0e068339f49fe"
+  "source_hash": "e81f46a7ea663e9521d01112863c84f69ecdc9f2529a9c9476d50846433cd831"
 }
