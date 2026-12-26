@@ -1,12 +1,20 @@
 # EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level
 
-This is a derivative BIDS EEG dataset converted from the Carnegie Mellon University Kilthub release [EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level](https://kilthub.cmu.edu/articles/dataset/EEG-BCI_Dataset_for_Real-time_Robotic_Hand_Control_at_Individual_Finger_Level/29104040/2), DOI: 10.1184/R1/29104040.v2, version 2. The source dataset is attributed to Yidan Ding and Bin He. The associated publication is Ding et al. (2025), *Nature Communications* 16(1):5401, DOI: 10.1038/s41467-025-61064-x ([PMC12209421](https://pmc.ncbi.nlm.nih.gov/articles/PMC12209421/)). The dataset is licensed CC-BY-NC-4.0.
+This BIDS derivative contains continuous EEG and finger task events from all 21 participants in the robotic hand control study. The conversion retained the acquisition rate of 1024 Hz and exported the source MATLAB signals to EDF. The paper also describes analyses at 100 Hz. Those processed signals and the online classifier predictions and probabilities are outside this release.
+
+## Source
+
+Yidan Ding and Bin He released the data under CC-BY-NC-4.0 on Carnegie Mellon University’s Kilthub, version 2.
+
+- [EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level](https://kilthub.cmu.edu/articles/dataset/EEG-BCI_Dataset_for_Real-time_Robotic_Hand_Control_at_Individual_Finger_Level/29104040/2)
+- Dataset DOI [10.1184/R1/29104040.v2](https://doi.org/10.1184/R1/29104040.v2)
+- Please cite [Ding et al. (2025), Nature Communications 16, 5401](https://doi.org/10.1038/s41467-025-61064-x).
 
 ## Dataset contents
 
-`DatasetType` is `derivative` because the upstream FieldTrip MATLAB run files were converted to BIDS-compatible EDF run files and accompanied by BIDS sidecars, event tables, and electrode coordinates; this is not an unprocessed source-recording distribution.
+The 738 BIDS session directories group runs by participant and experimental condition. Several directories can represent one experimental visit. Together they contain 6,384 runs totaling 246.6997 hours according to the recording sidecars. The participant table gives the number of condition directories, runs and hours per participant.
 
-The dataset contains exactly 21 anonymized subjects, `sub-S01` through `sub-S21`, with 738 sessions and 6384 continuous EEG recordings totaling 246.6997 hours. Subject-level session and run totals are recorded in `participants.tsv` and described by `participants.json`.
+The session labels combine the source folder terms. Movement means finger execution (`task-motorexecution`) and Imagery means imagined movement (`task-motorimagery`). Offline and Online distinguish training recordings from real-time control. Sess gives the source session number where applicable. The class count gives the number of target fingers. Base, Finetune and Smooth distinguish the base decoder, fine-tuned decoder and smoothed control. Run numbers follow the source run suffix.
 
 The exact session labels present in the repository are:
 
@@ -23,15 +31,25 @@ The exact session labels present in the repository are:
 - `OnlineSmoothMovement2classBase`, `OnlineSmoothMovement2classFinetune`, `OnlineSmoothMovement2classSmooth`
 - `OnlineSmoothMovement3classBase`, `OnlineSmoothMovement3classFinetune`, `OnlineSmoothMovement3classSmooth`
 
-Not every subject has every session label; the exact per-subject inventory is the set of `ses-*` directories and the counts in `participants.tsv`. In particular, the upstream `S07/OnlineImagery_Sess05_3class_Base` condition is not present in this converted checkout because its upstream runs lacked event markers.
+The source README identifies one fifth-session, three-class online imagery condition with the base decoder that lacks event markers. Its runs were omitted. Participants differed in how many online sessions they completed.
 
 ## Recording and event details
 
-- All 6384 recordings are BioSemi ActiveTwo continuous EEG with exactly 128 EEG channels per recording and a sampling rate of exactly 1024 Hz. The same values are present in every `*_eeg.json` and `*_channels.tsv` recording description.
-- The recordings use `task-motorexecution` for 2,420 runs and `task-motorimagery` for 3,964 runs. The task labels describe offline and real-time online robotic hand control at the individual-finger level.
-- Each run has an EDF file, EEG sidecar, channels table, events TSV, and events JSON. Event markers are `target_thumb`, `target_index`, `target_middle`, `target_pinky`, and `trial_end`; the corresponding event codes are 4, 1, 2, 3, and 5, respectively. Event onsets are in seconds and samples, with zero-duration impulse events.
-- Recording timestamps are scrubbed (`acq_time` is `n/a` in `*_scans.tsv`; EEG sidecars do not expose an acquisition date).
-- Electrode coordinates use the BIDS `CapTrak` coordinate-system files and the `biosemi128.elc` placement.
+All 6,384 runs have 128 BioSemi ActiveTwo EEG channels at 1024 Hz. The EEG sidecars describe the BioSemi CMS/DRL acquisition arrangement. The converter used the supplied `biosemi128.elc` cap template for electrode positions in CapTrak coordinates. Scan tables use `n/a` for acquisition time.
+
+There are 2,420 execution runs and 3,964 imagery runs. Each EDF has a recording sidecar, a channel table and a pair of event files. Event onsets appear in seconds and as zero-based sample indices. Each marker has zero duration.
+
+The event tables use the same numeric `value` for each `trial_type` throughout the dataset. The conversion originally numbered markers within runs. This release applies the offline code set to every run while preserving the event labels, samples and times.
+
+| trial_type | value | Conditions |
+| --- | ---: | --- |
+| target_index | 1 | Offline and three-class online |
+| target_middle | 2 | Offline |
+| target_pinky | 3 | All |
+| target_thumb | 4 | All |
+| trial_end | 5 | All |
+
+The source MATLAB target values follow a separate convention. The converter interpreted 1 as thumb, 2 as index, 3 as middle and 4 as pinky. The source README lists 1, 2 and 4 for online targets and describes the middle finger in the offline protocol.
 
 ## Derivatives
 
@@ -60,4 +78,6 @@ There are no processing scripts or source archives in this repository. No MATLAB
 
 ## Ethics
 
-Every experiment involving human participants was carried out under a protocol approved by the Institutional Review Board of Carnegie Mellon University. Each participant gave informed written consent.
+[Ding et al., full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12209421/)
+
+> Every experiment involving human participants have been carried out following a protocol approved by the Institutional Review Board of Carnegie Mellon University. Each participant gave informed written consent.

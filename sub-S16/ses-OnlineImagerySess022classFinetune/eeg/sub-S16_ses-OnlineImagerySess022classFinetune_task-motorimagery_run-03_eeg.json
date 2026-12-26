@@ -17,5 +17,5 @@
   "TriggerChannelCount": 0,
   "ManufacturersModelName": "ActiveTwo",
   "SoftwareVersions": "ActiView 9.02 (Win64)",
-  "TaskDescription": "Individual-finger robotic hand BCI (OnlineImagery_Sess02_2class_Finetune): thumb, index, middle, or pinky motorimagery."
+  "TaskDescription": "Online robotic hand control using motor imagery of the thumb or pinky."
 }

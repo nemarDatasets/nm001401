@@ -1,9 +1,12 @@
+1.0.4	2026-12-26
+	- Documented Kilthub v2 coverage, event codes and the study ethics statement. Applied the offline event codes across all runs without changing labels or timing. Corrected the online target lists in EEG sidecars.
+
 1.0.3	2026-12-20
 	- Corrected the README and dataset metadata to document the derivative BIDS conversion, complete subject/session/recording inventory, 128-channel 1024 Hz recordings, marker set, and directory layout.
 	- Replaced internal curation-framework wording in GeneratedBy with neutral pipeline wording and refreshed the official CC-BY-NC-4.0 LICENSE.
 
-1.0.1 2026-12-16
-  - Added verbatim LICENSE file matching dataset_description.json (CC-BY-NC-4.0).
+1.0.1	2026-12-16
+	- Added verbatim LICENSE file matching dataset_description.json (CC-BY-NC-4.0).
 
-1.0.0 2026-12-11
-  - Converted 128-ch BioSemi EEG MAT recordings from CMU Kilthub doi:10.1184/R1/29104040.v2 (CC-BY-NC-4.0) to BIDS EDF.
+1.0.0	2026-12-11
+	- Converted 128-ch BioSemi EEG MAT recordings from CMU Kilthub doi:10.1184/R1/29104040.v2 (CC-BY-NC-4.0) to BIDS EDF.
