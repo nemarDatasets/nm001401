@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+	- Corrected the README coverage statement. It now reports that 144 source runs of sub-S07 are not included, of which 8 belong to the condition without event markers. No recordings changed.
+
 1.0.6	2026-12-26
 	- Clarified in the README that the LICENSE file holds the CC-BY-NC-4.0 legal code below a one-line NEMAR notice.
 

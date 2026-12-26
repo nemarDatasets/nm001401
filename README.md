@@ -1,6 +1,6 @@
 # EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level
 
-This BIDS derivative contains continuous EEG and finger task events from all 21 participants in the robotic hand control study. The conversion retained the acquisition rate of 1024 Hz and exported the source MATLAB signals to EDF. The paper also describes analyses at 100 Hz. Those processed signals and the online classifier predictions and probabilities are outside this release.
+This BIDS derivative contains continuous EEG and finger task events from all 21 participants in the robotic hand control study. It includes every source run for 20 participants and part of the runs for `sub-S07` (see Coverage of the source release). The conversion retained the acquisition rate of 1024 Hz and exported the source MATLAB signals to EDF. The paper also describes analyses at 100 Hz. Those processed signals and the online classifier predictions and probabilities are outside this release.
 
 ## Source
 
@@ -31,7 +31,14 @@ The exact session labels present in the repository are:
 - `OnlineSmoothMovement2classBase`, `OnlineSmoothMovement2classFinetune`, `OnlineSmoothMovement2classSmooth`
 - `OnlineSmoothMovement3classBase`, `OnlineSmoothMovement3classFinetune`, `OnlineSmoothMovement3classSmooth`
 
-The source README identifies one fifth-session, three-class online imagery condition with the base decoder that lacks event markers. Its runs were omitted. Participants differed in how many online sessions they completed.
+### Coverage of the source release
+
+The source archives hold 6,528 run files and this dataset contains 6,384 of them. The other 144 runs all belong to `sub-S07`. For the remaining 20 participants, every source run is included.
+
+- Eight of the 144 runs are the fifth-session, three-class online imagery condition with the base decoder. The source README reports that their event markers are missing.
+- The other 136 runs were not converted, and the source README reports no missing markers for them. They cover the fifth-session, three-class online imagery condition with the fine-tuned decoder (8 runs), all online movement sessions (64 runs), and all smoothed-control sessions for imagery and movement (64 runs).
+
+`sub-S07` therefore has offline runs and most online imagery runs, but no online movement or smoothed-control runs. Those runs are available from the source record. According to the source README, 16 participants completed the additional online sessions and five did not.
 
 ## Recording and event details
 
