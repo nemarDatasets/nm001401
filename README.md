@@ -51,9 +51,11 @@ The event tables use the same numeric `value` for each `trial_type` throughout t
 
 The source MATLAB target values follow a separate convention. The converter interpreted 1 as thumb, 2 as index, 3 as middle and 4 as pinky. The source README lists 1, 2 and 4 for online targets and describes the middle finger in the offline protocol.
 
+EDF stores these recordings in one-second records. When a run did not fill its last record, the export repeated the final sample up to the record boundary and marked that padding with a `BAD_ACQ_SKIP` annotation inside the EDF file. The padding is always shorter than one second. It is included in `RecordingDuration` and is not listed in the event tables, so exclude it from analysis. The EDF prefilter text `N:60.0Hz` records the power line frequency and does not mean that the conversion applied a notch filter.
+
 ## Derivatives
 
-`derivatives/neuralreport/` contains a quality-control and feasibility report: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`. Its report sampled 210 of the 6384 recordings for waveform/PSD figures and verified all 6384 EDF headers and durations.
+`derivatives/neuralreport/` contains a quality-control and feasibility report: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`. The quality-control summary analysed a sample of 210 of the 6384 recordings, with all 21 participants represented, and checked the headers and durations of all 6384 EDF files. The HTML report covers metadata and event timelines for three participants. It did not complete a signal check, so it gives no verdict on evoked responses or decoding.
 
 ## Directory layout
 

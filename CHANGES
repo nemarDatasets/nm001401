@@ -1,3 +1,6 @@
+1.0.5	2026-12-26
+	- Documented the end-of-run padding and prefilter text in the EDF files. Corrected the description of the quality-control report and its summary metadata.
+
 1.0.4	2026-12-26
 	- Documented Kilthub v2 coverage, event codes and the study ethics statement. Applied the offline event codes across all runs without changing labels or timing. Corrected the online target lists in EEG sidecars.
 
