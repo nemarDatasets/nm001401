@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "description": "Continuous 128-channel BioSemi EEG recorded at 1024 Hz from 21 participants performing real-time robotic hand control at the individual finger level. The recordings include finger movement execution and motor imagery, with offline training runs and online control runs under several decoder conditions. This BIDS derivative converts the original MATLAB signals to EDF/BDF with finger-target event markers and electrode positions.",
-  "methods_description": "EEG was acquired with a 128-channel BioSemi ActiveTwo system at 1024 Hz while participants executed or imagined finger movements (thumb, index, middle, pinky). Offline training and online real-time control sessions used base, fine-tuned and smoothed decoders. Source MATLAB FieldTrip signals were converted to EDF, or to 24-bit BDF where large amplitudes required it, with events and CapTrak electrode coordinates from the biosemi128.elc template.",
+  "description": "A BIDS derivative of a 128-channel EEG brain-computer interface dataset for real-time robotic hand control at the individual finger level. It contains continuous 1024 Hz BioSemi recordings and finger-target events from 21 participants performing finger movement execution and motor imagery, in offline training and online control sessions with base, fine-tuned and smoothed decoders. The data were converted from the original MATLAB release to EDF and BDF with standardized event coding.",
+  "methods_description": "EEG was recorded with a 128-channel BioSemi ActiveTwo system at 1024 Hz while participants performed or imagined finger movements (thumb, index, middle, pinky) in offline and online real-time robotic hand control sessions. Source MATLAB signals were converted to EDF or BDF (24-bit for runs with large amplitude excursions), with events in seconds and sample indices and electrode positions from the biosemi128.elc template in CapTrak coordinates.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,13 +26,16 @@
       "term": "EEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "motor imagery"
     },
     {
-      "term": "motor execution"
+      "term": "movement execution"
     },
     {
       "term": "robotic hand control"
@@ -80,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0ee193629936e77e59ab37a691452c9d7511a1979132500a58cbe03ef76295c4"
+  "source_hash": "b3ebf265dd3b6ef01a513e0bd7e025fc31bffaf2808c16dbca40e202999a775d"
 }
