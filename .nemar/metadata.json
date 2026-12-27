@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "description": "A BIDS derivative of continuous 128-channel BioSemi EEG recorded at 1024 Hz from 21 participants performing or imagining individual finger movements to control a robotic hand in real time. It comprises 6,384 runs across offline training and online control sessions, with finger-target event markers, converted from the source MATLAB files to EDF. The dataset supports research on non-invasive brain-computer interface decoding at the individual finger level.",
-  "methods_description": "EEG was recorded with a 128-channel BioSemi ActiveTwo system at 1024 Hz during finger movement execution and motor imagery, in offline training and online real-time control sessions (base, fine-tuned and smoothed decoders). Source MATLAB files were converted to EDF with biosemi128.elc electrode coordinates and event tables for finger targets.",
+  "description": "A BIDS derivative of continuous 128-channel BioSemi EEG recorded at 1024 Hz from 21 participants performing real-time robotic hand control at the individual finger level. It includes finger-target event markers for offline and online sessions of motor execution and motor imagery, with 2-class and 3-class decoding and smoothed-control conditions. The data were converted from the original MATLAB files to EDF and BDF. The release covers 6,384 runs, about 246.7 hours, and is derived from the Carnegie Mellon University KiltHub deposit.",
+  "methods_description": "EEG was recorded with a 128-channel BioSemi ActiveTwo system at 1024 Hz while participants executed or imagined finger movements, in offline training and online robotic hand control sessions. The source MATLAB (FieldTrip) signals were converted to EDF, or to 24-bit BDF for runs with large amplitude excursions. Electrode positions come from the biosemi128 cap template in CapTrak coordinates, and events mark finger targets and trial ends.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,6 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
@@ -75,6 +74,7 @@
     "217 GB (6385 files)"
   ],
   "formats": [
+    ".bdf",
     ".edf",
     ".html",
     ".json",
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d762e6687e108d76d31ade8be26ef2d729a8cbe59c61649b2843977b6b48b7e3"
+  "source_hash": "486f829e7da5ed0a27704a98969bda9d0cceae53031e5a1f22396494aa695e3d"
 }
