@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "description": "Continuous 128-channel BioSemi EEG recordings from 21 participants performing or imagining individual finger movements, used for real-time EEG-based brain-computer interface control of a robotic hand. The BIDS derivative contains 6,384 runs (about 246.7 hours) recorded at 1024 Hz across offline training and online control conditions, with finger-target event markers. Conditions cover movement execution and motor imagery, two- and three-class decoding, and base, fine-tuned and smoothed decoder control.",
-  "methods_description": "EEG was recorded with a 128-channel BioSemi ActiveTwo system at 1024 Hz during finger movement execution and motor imagery tasks, in offline training and online robotic hand control sessions. Source MATLAB FieldTrip signals were converted to EDF or BDF with finger-target events and biosemi128.elc electrode positions in CapTrak coordinates.",
+  "description": "A BIDS derivative of continuous 128-channel BioSemi EEG recorded at 1024 Hz from 21 participants controlling a robotic hand at the individual finger level. It covers finger movement execution and motor imagery, in offline training and real-time online control sessions. Runs are exported to EDF/BDF with finger-target event markers and electrode positions.",
+  "methods_description": "128-channel BioSemi ActiveTwo EEG was recorded at 1024 Hz during finger execution and imagery tasks. Offline training sessions and online real-time control sessions used base, fine-tuned, and smoothed decoders. Source MATLAB FieldTrip signals were converted to EDF or BDF with events and biosemi128 electrode coordinates in CapTrak space.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,9 +26,7 @@
       "term": "EEG"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "motor imagery"
@@ -41,11 +39,6 @@
     },
     {
       "term": "finger decoding"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -87,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8627795ee48e3430953efffb252ce63da24d32dac2937498b318318bbab65975"
+  "source_hash": "850379038610a1142965ada38f1071de0235bcf2fc2133ac7c6dd237c7033a83"
 }
