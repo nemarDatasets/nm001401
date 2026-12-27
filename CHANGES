@@ -1,3 +1,6 @@
+1.0.10	2026-12-27
+	- Reconverted 100 runs from source MATLAB to 24-bit BDF to preserve precision. Updated scan tables, described large source amplitudes and retained the older EDF exports separately. Regenerated NeuralReport for the 100 reconverted runs.
+
 1.0.9	2026-12-26
 	- Documented the NEMAR notice restored above the CC-BY-NC-4.0 legal code after 1.0.8. Clarified how the study processed the EEG for analysis. The deposited recordings remain at 1024 Hz.
 

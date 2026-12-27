@@ -1,6 +1,6 @@
 {
   "Name": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "Version": "1.0.9",
+  "Version": "1.0.10",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-4.0",
@@ -22,8 +22,8 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "MAT-to-BIDS EDF conversion pipeline",
-      "Description": "Converted 128-channel BioSemi FieldTrip MAT run files and finger-target events to BIDS EDF with biosemi128.elc coordinates."
+      "Name": "MAT-to-BIDS EEG conversion",
+      "Description": "Converted continuous 128-channel BioSemi FieldTrip MATLAB signals to EDF or BDF with finger-target events and biosemi128.elc coordinates."
     }
   ],
   "EthicsApprovals": [
