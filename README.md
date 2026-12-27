@@ -68,7 +68,7 @@ Use the scan tables to select the 6,284 EDF and 100 BDF runs under the participa
 
 ## Derivatives
 
-`derivatives/neuralreport/` contains a quality-control and feasibility report: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`. The quality-control summary covers all 100 reconverted BDF runs from 14 participants (3.9625 hours). The HTML report covers metadata and event timelines for up to three participants. It gives no verdict on evoked responses or decoding.
+`derivatives/neuralreport/` contains a quality-control and feasibility report: `README.md`, `dataset_description.json`, `report.html`, and `summary.json`. The quality-control summary covers all 6,384 recordings from 21 participants (`sub-S01` through `sub-S21`). The HTML report covers metadata and event timelines for up to three participants. It gives no verdict on evoked responses or decoding.
 
 ## Directory layout
 
@@ -76,7 +76,7 @@ Use the scan tables to select the 6,284 EDF and 100 BDF runs under the participa
 dataset_description.json       Dataset metadata and provenance
 README.md                      This documentation
 CHANGES                        Tab-separated version history
-LICENSE                        NEMAR license notice followed by the CC-BY-NC-4.0 legal code
+LICENSE                        Exact CC-BY-NC-4.0 legal text with no additions
 participants.tsv/json          Subject inventory and column definitions
 derivatives/neuralreport/      QC report and derivative metadata
 sub-*/ses-*/

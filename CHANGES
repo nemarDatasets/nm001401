@@ -1,3 +1,7 @@
+1.0.11	2026-12-27
+	- Updated README.md NeuralReport QC summary to reflect all 6,384 recordings across 21 participants (regenerated after full hydration).
+	- Updated README.md directory listing to state LICENSE contains exact CC-BY-NC-4.0 legal text with no additional archive notice line.
+
 1.0.10	2026-12-27
 	- Reconverted 100 runs from source MATLAB to 24-bit BDF to preserve precision. Updated scan tables, described large source amplitudes and retained the older EDF exports separately. Regenerated NeuralReport for the 100 reconverted runs.
 

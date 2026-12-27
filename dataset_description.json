@@ -1,6 +1,6 @@
 {
   "Name": "EEG-BCI Dataset for Real-time Robotic Hand Control at Individual Finger Level",
-  "Version": "1.0.10",
+  "Version": "1.0.11",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-4.0",
