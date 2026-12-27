@@ -1,5 +1,5 @@
 1.0.11	2026-12-27
-	- Marked channels with a constant value bad in 19 runs (1,071 channel entries) and listed the runs in README.md. No recording changed.
+	- Marked channels with a constant value bad in 21 runs (1,221 channel entries) and listed the runs in README.md. No recording changed.
 	- Updated README.md NeuralReport QC summary to reflect all 6,384 recordings across 21 participants (regenerated after full hydration).
 	- Updated README.md directory listing to state LICENSE contains exact CC-BY-NC-4.0 legal text with no additional archive notice line.
 

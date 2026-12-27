@@ -1,117 +1,117 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-A1	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A2	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A3	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A4	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A5	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A6	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A7	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A8	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A9	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A10	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A11	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A12	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A13	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A14	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A15	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A16	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A17	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A18	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A19	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A20	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A21	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A22	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A23	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A24	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A25	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A26	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A27	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A28	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A29	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A30	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A31	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-A32	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B1	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B2	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B3	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B4	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B5	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B6	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B7	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B8	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B9	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B10	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B11	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B12	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B13	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B14	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B15	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B16	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B17	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B18	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B19	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B20	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B21	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B22	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B23	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B24	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B25	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B26	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B27	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B28	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B29	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B30	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B31	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-B32	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C1	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C2	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C3	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C4	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C5	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C6	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C7	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C8	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C9	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C10	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C11	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C12	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C13	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C14	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C15	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C16	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C17	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C18	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C19	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C20	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C21	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C22	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C23	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C24	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C25	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C26	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C27	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C28	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C29	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C30	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C31	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-C32	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D1	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D2	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D3	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D4	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D5	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D6	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D7	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D8	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D9	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D10	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D11	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D12	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D13	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D14	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D15	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D16	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D17	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
+A1	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A2	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A3	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A4	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A5	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A6	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A7	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A8	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A9	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A10	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A11	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A12	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A13	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A14	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A15	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A16	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A17	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A18	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A19	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A20	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A21	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A22	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A23	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A24	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A25	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A26	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A27	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A28	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A29	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A30	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A31	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+A32	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B1	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B2	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B3	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B4	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B5	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B6	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B7	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B8	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B9	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B10	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B11	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B12	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B13	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B14	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B15	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B16	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B17	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B18	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B19	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B20	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B21	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B22	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B23	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B24	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B25	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B26	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B27	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B28	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B29	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B30	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B31	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+B32	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C1	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C2	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C3	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C4	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C5	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C6	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C7	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C8	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C9	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C10	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C11	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C12	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C13	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C14	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C15	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C16	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C17	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C18	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C19	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C20	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C21	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C22	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C23	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C24	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C25	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C26	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C27	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C28	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C29	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C30	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C31	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+C32	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D1	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D2	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D3	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D4	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D5	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D6	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D7	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D8	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D9	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D10	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D11	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D12	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D13	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D14	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D15	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D16	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D17	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
 D18	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
 D19	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
 D20	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
@@ -120,10 +120,10 @@ D22	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
 D23	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
 D24	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
 D25	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D26	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D27	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D28	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D29	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D30	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D31	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
-D32	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	good	n/a
+D26	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D27	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D28	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D29	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D30	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D31	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
+D32	EEG	uV	n/a	n/a	ElectroEncephaloGram	1024.0	bad	constant value in 46 % of the recording
