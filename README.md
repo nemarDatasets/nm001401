@@ -44,6 +44,8 @@ The source archives hold 6,528 run files and this dataset contains 6,384 of them
 
 All 6,384 runs have 128 BioSemi ActiveTwo EEG channels at 1024 Hz. The EEG sidecars describe the BioSemi CMS/DRL acquisition arrangement. The converter used the supplied `biosemi128.elc` cap template for electrode positions in CapTrak coordinates. Scan tables use `n/a` for acquisition time.
 
+In 19 of the 6,384 runs, 17 to 120 channels hold one constant value for the whole recording (16 runs) or for 80 to 92 % of it (3 runs). These 1,071 channel entries are marked `bad` in the channel tables of those runs, with the reason in `status_description`: sub-S04 OfflineImagery runs 25 to 32 (64 channels each), sub-S10 OfflineImagery runs 26 to 30 (47 each), sub-S13 OfflineMovement run 22 (64), sub-S05 OfflineMovement run 32 (120), sub-S12 OnlineImagerySess012classBase runs 07 and 08 (36 each), sub-S07 OnlineImagerySess043classFinetune run 08 (51) and sub-S18 OfflineMovement run 09 (17). These 19 runs were read completely; the others were checked only in short excerpts.
+
 There are 2,420 execution runs and 3,964 imagery runs. Each active recording has a recording sidecar, a channel table and a pair of event files. Event onsets appear in seconds and as zero-based sample indices. Each marker has zero duration.
 
 The event tables use the same numeric `value` for each `trial_type` throughout the dataset. The conversion originally numbered markers within runs. This release applies the offline code set to every run while preserving the event labels, samples and times.
