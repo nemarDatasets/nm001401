@@ -96,3 +96,9 @@ There are no processing scripts or source archives in this repository. No MATLAB
 [Ding et al., full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12209421/)
 
 > Every experiment involving human participants have been carried out following a protocol approved by the Institutional Review Board of Carnegie Mellon University. Each participant gave informed written consent.
+
+## Recording Count and Legacy Source Files (`sourcedata/`)
+
+This dataset contains **6384 recordings** across 21 subjects (`sub-S01` through `sub-S21`).
+
+`sourcedata/` holds **101 files** preserving the 100 original legacy EDF exports (whose corresponding runs in `sub-*/` were reconverted from MATLAB to 24-bit BDF to resolve high-amplitude quantization) plus accompanying metadata.
